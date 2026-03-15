@@ -1,0 +1,13 @@
+{
+  "name": "kabab-aldeera-pos-network",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Restaurant POS network-ready package for Kabab Aldeera",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
